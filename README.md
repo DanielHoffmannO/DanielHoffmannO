@@ -19,7 +19,10 @@ Desde os 11 anos mergulhado no mundo da tecnologia, comecei minha jornada na rob
 - [Vídeo da Competição](https://www.youtube.com/watch?v=sbHdO1i-yuQ)
 
 ## Formação e Carreira 🎓
-- **Graduado em Análise e Desenvolvimento de Sistemas**
+- **Desenvolvedor Full Stack na Havan** (2021 - presente)
+- **Pós-graduado em Engenharia da Computação** - UNINTER
+- **Pós-graduado em Gestão de Projetos** - UNINTER
+- **Graduado em Análise e Desenvolvimento de Sistemas** - UNINTER
 
 ## 🛠️ Habilidades Técnicas
 
