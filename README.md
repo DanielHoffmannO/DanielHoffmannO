@@ -6,7 +6,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=github-pages&logoColor=00ff41)](https://danielhoffmanno.github.io/DanielHoffmannO/)
 
 ## Sobre
-Desenvolvedor Full Stack C#/.NET na Havan desde 2021, no sistema de crédito usado por mais de 150 lojas: análise, limite, cobrança, cartões e biometria. Migração do monólito para microsserviços (ASP.NET Core, RabbitMQ), APIs REST e interfaces com React, Angular e Blazor.
+Desenvolvedor Full Stack C#/.NET na Havan desde 2021, no sistema de crédito usado por mais de 200 lojas: análise, limite, cobrança, cartões e biometria. Migração do monólito para microsserviços (ASP.NET Core, RabbitMQ), APIs REST e interfaces com React, Angular e Blazor.
 
 ## Projeto em destaque
 [CofreSenhas](https://github.com/DanielHoffmannO/CofreSenhas): gerenciador de senhas com back-end em Rust (axum) e SQLite e front-end em React/TypeScript. ChaCha20-Poly1305, Argon2, JWT e 2FA (TOTP).
