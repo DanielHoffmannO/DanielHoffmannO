@@ -1,28 +1,27 @@
-# Daniel Hoffmann  👨‍💻  
+# Daniel Hoffmann  
 **Desenvolvedor Full Stack**  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-hoffmann-bonicio/)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:daniel2001hoffmann@outlook.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=github-pages&logoColor=00ff41)](https://danielhoffmanno.github.io/DanielHoffmannO/)
 
-## Sobre  
-Desde os 11 anos mergulhado no mundo da tecnologia, comecei minha jornada na robótica escolar e nunca mais parei! Apaixonado por resolver problemas através do código e compartilhar conhecimento com a comunidade tech.  
-📺 Veja minha entrevista na [Globo](https://www.youtube.com/watch?v=UgN4oar-Vvg) e no [Canal Futura](https://www.youtube.com/watch?v=q953WxfDzF8)  
+## Sobre
+Desenvolvedor Full Stack C#/.NET na Havan desde 2021, no sistema de crédito usado por mais de 150 lojas: análise, limite, cobrança, cartões e biometria. Migração do monólito para microsserviços (ASP.NET Core, RabbitMQ), APIs REST e interfaces com React, Angular e Blazor.
 
-## Minha Jornada 🌍
-### 🏆 Vice-Campeão Mundial - St. Louis, EUA (2013)
-- [Reportagem no Correio Braziliense](https://www.correiobraziliense.com.br/app/noticia/eu-estudante/ensino_educacaobasica/2013/04/30/ensino_educacaobasica_interna,363686/sesi-sp-e-vice-campeao-mundial-de-robotica-nos-estados-unidos.shtml)
-### 🥇 Campeão Internacional - Tenerife, Espanha (2016)
-- [Matéria da FIESP](https://www.fiesp.com.br/noticias/equipe-de-ourinhos-da-ao-sesi-sp-terceiro-titulo-internacional-de-robotica/)
-### 🥉 Terceiro Lugar Internacional - Debrecen, Hungria (2018)
-- [Notícia do SESI Ourinhos](https://ourinhos.sesisp.org.br/noticia/equipe-de-robotica-garante-classificacao-para-competicao-internacional)
-- [Vídeo da Competição](https://www.youtube.com/watch?v=sbHdO1i-yuQ)
+## Projeto em destaque
+[CofreSenhas](https://github.com/DanielHoffmannO/CofreSenhas): gerenciador de senhas com back-end em Rust (axum) e SQLite e front-end em React/TypeScript. ChaCha20-Poly1305, Argon2, JWT e 2FA (TOTP).
 
-## Formação e Carreira 🎓
-- **Desenvolvedor Full Stack na Havan** (2021 - presente)
-- **Pós-graduado em Engenharia da Computação** - UNINTER
-- **Pós-graduado em Gestão de Projetos** - UNINTER
-- **Graduado em Análise e Desenvolvimento de Sistemas** - UNINTER
+## Formação
+- Pós-graduação em Engenharia da Computação - UNINTER
+- Pós-graduação em Gestão de Projetos - UNINTER
+- Análise e Desenvolvimento de Sistemas - UNINTER
+- Técnico em Eletromecânica - Senai São Paulo
+
+## Robótica competitiva
+- Vice-campeão mundial FLL, St. Louis, EUA (2013): [Correio Braziliense](https://www.correiobraziliense.com.br/app/noticia/eu-estudante/ensino_educacaobasica/2013/04/30/ensino_educacaobasica_interna,363686/sesi-sp-e-vice-campeao-mundial-de-robotica-nos-estados-unidos.shtml)
+- Campeão internacional, Tenerife, Espanha (2016): [FIESP](https://www.fiesp.com.br/noticias/equipe-de-ourinhos-da-ao-sesi-sp-terceiro-titulo-internacional-de-robotica/)
+- 3º lugar internacional, Debrecen, Hungria (2018): [SESI Ourinhos](https://ourinhos.sesisp.org.br/noticia/equipe-de-robotica-garante-classificacao-para-competicao-internacional) · [vídeo](https://www.youtube.com/watch?v=sbHdO1i-yuQ)
+- Entrevistas: [Globo](https://www.youtube.com/watch?v=UgN4oar-Vvg) · [Canal Futura](https://www.youtube.com/watch?v=q953WxfDzF8)
 
 ## 🛠️ Habilidades Técnicas
 

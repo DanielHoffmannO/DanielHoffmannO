@@ -73,12 +73,12 @@ const TRANSLATIONS = Object.freeze({
     'nav.certificados': 'certificados',
     'nav.contato': 'contato',
     'home.title': 'DANIEL HOFFMANN — Desenvolvedor Full Stack',
-    'home.desc': 'Desenvolvedor Full Stack com histórico internacional em robótica.<br>Graduado em <strong class="text-amber">Análise e Desenvolvimento de Sistemas</strong>.<br>Desde os 11 anos transformando curiosidade em código.',
-    'sobre.resumo': 'Desenvolvedor Full Stack com <span class="highlight-green"><span data-year-from="2021"></span> anos de experiência</span> em C# e .NET atuando no sistema de crédito da Havan, que atende <span class="highlight-amber">150+ lojas</span> físicas. Especialista em análise de crédito, liberação de limite, cobrança, emissão de cartão e integração biométrica. Criação de um servidor MCP que reúne os projetos do time e interfaces com React, Angular e Blazor. Vivência em arquitetura de software com Clean Architecture, DDD, microsserviços, mensageria (RabbitMQ), containers (Docker, Rancher) e CI/CD. Trajetória de <span class="highlight-green"><span data-year-from="2013"></span> anos em robótica competitiva</span> com 3 títulos internacionais, incluindo um vice-campeonato mundial.',
-    'sobre.formacao': 'Graduado em <strong>Análise e Desenvolvimento de Sistemas</strong>. <strong>Pós-graduado em Engenharia da Computação e em Gestão de Projetos</strong>. Técnico em Eletromecânica pelo Senai.',
+    'home.desc': 'Desenvolvedor Full Stack C#/.NET. Sistema de crédito de 150+ lojas na Havan.<br>Pós-graduação em <strong class="text-amber">Engenharia da Computação</strong> e Gestão de Projetos.<br>Vice-campeão mundial de robótica (FLL, 2013).',
+    'sobre.resumo': 'Desenvolvedor Full Stack C#/.NET há <span class="highlight-green"><span data-year-from="2021"></span> anos</span> na Havan, no sistema de crédito usado por <span class="highlight-amber">150+ lojas</span> físicas: análise, limite, cobrança, cartões e biometria. Atuo na migração do monólito para microsserviços com ASP.NET Core e RabbitMQ, em APIs REST para lojas, app mobile e bureaus de crédito, e em interfaces com React, Angular e Blazor.',
+    'sobre.formacao': '<strong>Pós-graduação em Engenharia da Computação e em Gestão de Projetos</strong> (UNINTER). Graduado em <strong>Análise e Desenvolvimento de Sistemas</strong> (UNINTER). Técnico em Eletromecânica (Senai).',
     'sobre.exp.title': '# ---- experiência profissional ----',
     'sobre.exp.cargo': 'Programador de Software - Havan',
-    'sobre.exp.desc': 'Sistema de crédito para 150+ lojas físicas. Especialista em análise de crédito, liberação de limite, cobrança e emissão de cartões com integração biométrica. Criação de um servidor MCP que reúne os projetos do time e interfaces com React, Angular e Blazor.',
+    'sobre.exp.desc': 'Mantenho o sistema de crédito e a biometria na liberação de crédito. Testes unitários e de integração, code review, Docker, Rancher, CI/CD, Datadog e Grafana. Criei um servidor MCP que reúne os projetos do time.',
     'sobre.form.title': '# ---- formação ----',
     'sobre.stack.title': '# ---- stack técnica ----',
     'sobre.robo.title': '# ---- conquistas internacionais ----',
@@ -96,12 +96,12 @@ const TRANSLATIONS = Object.freeze({
     'nav.certificados': 'certificates',
     'nav.contato': 'contact',
     'home.title': 'DANIEL HOFFMANN — Full Stack Developer',
-    'home.desc': 'Full Stack Developer with international robotics background.<br>Graduated in <strong class="text-amber">Systems Analysis and Development</strong>.<br>Turning curiosity into code since age 11.',
-    'sobre.resumo': 'Full Stack Developer with <span class="highlight-green"><span data-year-from="2021"></span> years of experience</span> in C# and .NET working on Havan\'s credit system, serving <span class="highlight-amber">150+ physical stores</span>. Specialist in credit analysis, limit approval, billing, card issuance, and biometric integration. Built an MCP server that brings together the team\'s projects, and interfaces with React, Angular, and Blazor. Experience in software architecture with Clean Architecture, DDD, microservices, messaging (RabbitMQ), containers (Docker, Rancher), and CI/CD. <span class="highlight-green"><span data-year-from="2013"></span> years in competitive robotics</span> with 3 international titles, including a world runner-up finish.',
-    'sobre.formacao': 'Graduated in <strong>Systems Analysis and Development</strong>. <strong>Postgraduate in Computer Engineering and in Project Management</strong>. Electromechanics Technician from Senai.',
+    'home.desc': 'Full Stack Developer (C#/.NET). Credit system for 150+ stores at Havan.<br>Postgraduate studies in <strong class="text-amber">Computer Engineering</strong> and Project Management.<br>World robotics runner-up (FLL, 2013).',
+    'sobre.resumo': 'Full Stack Developer (C#/.NET) with <span class="highlight-green"><span data-year-from="2021"></span> years</span> at Havan, working on the credit system used by <span class="highlight-amber">150+ physical stores</span>: credit analysis, limits, billing, cards, and biometrics. I work on the monolith-to-microservices migration with ASP.NET Core and RabbitMQ, on REST APIs for stores, the mobile app, and credit bureaus, and on interfaces with React, Angular, and Blazor.',
+    'sobre.formacao': '<strong>Postgraduate studies in Computer Engineering and Project Management</strong> (UNINTER). Degree in <strong>Systems Analysis and Development</strong> (UNINTER). Electromechanics Technician (Senai).',
     'sobre.exp.title': '# ---- professional experience ----',
     'sobre.exp.cargo': 'Software Developer - Havan',
-    'sobre.exp.desc': 'Credit system for 150+ physical stores. Specialist in credit analysis, limit approval, billing, and card issuance with biometric integration. Built an MCP server that brings together the team\'s projects, and interfaces with React, Angular, and Blazor.',
+    'sobre.exp.desc': 'I maintain the credit system and the biometrics used in credit approval. Unit and integration tests, code review, Docker, Rancher, CI/CD, Datadog, and Grafana. I built an MCP server that brings together the team\'s projects.',
     'sobre.form.title': '# ---- education ----',
     'sobre.stack.title': '# ---- tech stack ----',
     'sobre.robo.title': '# ---- international achievements ----',
@@ -327,7 +327,7 @@ window.portfolio = Object.freeze({
     console.log('%cComandos: portfolio.help() whoami() theme([dark|light]) clear() contact()', 'color:#00ff41');
   },
   whoami() {
-    console.log(`${CONFIG.terminal.user}@${CONFIG.terminal.host} — Desenvolvedor Full Stack (C#/.NET), 3 títulos internacionais de robótica`);
+    console.log(`${CONFIG.terminal.user}@${CONFIG.terminal.host} — Desenvolvedor Full Stack (C#/.NET)`);
   },
   theme(name) {
     const cur = document.documentElement.getAttribute('data-theme');
