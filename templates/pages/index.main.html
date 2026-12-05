@@ -1,35 +1,112 @@
   <main class="page" id="main" tabindex="-1">
     <div class="term">
-      <section class="hero-cmds" aria-label="Apresentação">
-        <div class="term-line reveal" aria-hidden="true">
+      <section class="hero" aria-label="Apresentação">
+        <div class="term-line" aria-hidden="true">
           <span class="prompt-user">daniel</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-sign-prompt">$</span>
           <span class="cmd">whoami</span>
         </div>
-        <div class="term-line reveal" aria-hidden="true"><span class="text-muted"># ============================================</span></div>
-        <div class="term-line reveal"><span class="text-muted" data-i18n="home.title">#   DANIEL HOFFMANN — Desenvolvedor Full Stack</span></div>
-        <div class="term-line reveal" aria-hidden="true"><span class="text-muted"># ============================================</span></div>
-        <div class="term-line reveal" aria-hidden="true">
-          <span class="prompt-user">daniel</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-sign-prompt">$</span>
-          <span class="cmd">cat perfil.txt</span>
+        <h1 class="hero-name">Daniel Hoffmann</h1>
+        <p class="hero-role"><span data-en="Full Stack Developer (C#/.NET)">Desenvolvedor Full Stack C#/.NET</span></p>
+        <p class="hero-typed" aria-hidden="true"><span class="text-muted">$ </span><span id="typed">./backend --dotnet</span><span class="cursor"></span></p>
+        <p class="hero-text" data-en="Since 2021 I have worked on the Havan credit system, used by more than 200 stores. In my spare time I run a home server and the apps that live on it.">Trabalho desde 2021 no sistema de crédito da Havan, usado por mais de 200 lojas. Fora do expediente mantenho um servidor em casa e os aplicativos que rodam nele.</p>
+        <div class="cta-row">
+          <a class="cta cta-main" href="projetos.html" data-en="see projects">ver projetos</a>
+          <a class="cta" href="Curriculo_Daniel_Hoffmann.docx" download data-en="download résumé (PT)">baixar currículo</a>
+          <a class="cta" href="https://www.linkedin.com/in/daniel-hoffmann-bonicio/" target="_blank" rel="noopener">linkedin</a>
+          <a class="cta" href="https://github.com/DanielHoffmannO" target="_blank" rel="noopener">github</a>
+          <a class="cta" href="mailto:daniel2001hoffmann@outlook.com">e-mail</a>
         </div>
       </section>
 
-      <section class="hero-heading reveal" aria-label="Resumo profissional">
-        <p data-i18n="home.desc">
-          Desenvolvedor Full Stack C#/.NET. Sistema de crédito de 200+ lojas na Havan.<br>
-          Pós-graduação em <strong class="text-amber">Engenharia da Computação</strong> e Gestão de Projetos.<br>
-          Vice-campeão mundial de robótica (FLL, 2013).
-        </p>
+      <section class="reveal" aria-label="Em números">
+        <ul class="stats">
+          <li class="stat"><span class="stat-num"><span data-year-from="2021">5</span></span><span class="stat-label" data-en="years at Havan">anos na Havan</span></li>
+          <li class="stat"><span class="stat-num">200+</span><span class="stat-label" data-en="stores use the credit system">lojas usam o sistema de crédito</span></li>
+          <li class="stat"><span class="stat-num">1.400+</span><span class="stat-label" data-en="automated tests in FilmesApi">testes automatizados no FilmesApi</span></li>
+          <li class="stat"><span class="stat-num">~30</span><span class="stat-label" data-en="containers on my home server">containers no servidor de casa</span></li>
+        </ul>
       </section>
 
-      <nav aria-label="Links rápidos">
-        <div class="term-line reveal" aria-hidden="true">
+      <section class="reveal" aria-label="Projetos em destaque">
+        <div class="term-line" aria-hidden="true">
           <span class="prompt-user">daniel</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-sign-prompt">$</span>
-          <span class="cmd">ls --categories ./navegacao/</span>
+          <span class="cmd">ls ./projetos/ --destaque</span>
         </div>
-        <div class="quick-links reveal">
+        <div class="cards cards-destaque">
+          <article class="card">
+            <h3><a href="https://github.com/DanielHoffmannO/FilmesApi" target="_blank" rel="noopener">FilmesApi</a></h3>
+            <p data-en="Home network streaming server: on-demand HLS transcoding, hardware acceleration on an ARM board and a screen built for an old smart TV.">Servidor de streaming para a rede de casa: transcodificação HLS sob demanda, aceleração pela VPU da placa ARM e uma tela feita para smart TV antiga.</p>
+            <div class="tags"><span class="tag">C#</span><span class="tag">.NET 10</span><span class="tag">SQLite</span><span class="tag">HLS</span><span class="tag">Docker</span></div>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/DanielHoffmannO/CofreSenhas" target="_blank" rel="noopener">CofreSenhas</a></h3>
+            <p data-en="Password manager with a Rust back end, 2FA (TOTP) and a Firefox extension. Rewritten from an earlier .NET version.">Gerenciador de senhas com back-end em Rust, 2FA (TOTP) e extensão para Firefox. Reescrito a partir de uma versão em .NET.</p>
+            <div class="tags"><span class="tag">Rust</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">SQLite</span></div>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/DanielHoffmannO/PagaRapido" target="_blank" rel="noopener">PagaRapido</a></h3>
+            <p data-en="Asynchronous payments study with simulated Pix: an API, two workers, RabbitMQ and real-time updates in the browser.">Estudo de pagamentos assíncronos com Pix simulado: API, dois workers, RabbitMQ e atualização em tempo real no navegador.</p>
+            <div class="tags"><span class="tag">.NET 9</span><span class="tag">RabbitMQ</span><span class="tag">SignalR</span><span class="tag">PostgreSQL</span><span class="tag">Vue</span></div>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/DanielHoffmannO/MausMorras" target="_blank" rel="noopener">MausMorras</a></h3>
+            <p data-en="Terminal game in Portuguese: half dungeon roguelike, half colony simulation.">Jogo de terminal em português: metade roguelike de masmorra, metade simulação de colônia.</p>
+            <div class="tags"><span class="tag">C#</span><span class="tag">.NET 10</span><span class="tag">terminal</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal" aria-label="Servidor de casa">
+        <div class="term-line" aria-hidden="true">
+          <span class="prompt-user">daniel</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~/servidor</span><span class="prompt-sign-prompt">$</span>
+          <span class="cmd">ssh casa</span>
+        </div>
+        <a class="banner" href="servidor.html">
+          <strong data-en="My home server">O servidor de casa</strong>
+          <span data-en="An ARM board with about 30 containers: HTTPS proxy with 2FA, own DNS, VPN, encrypted backups and monitoring. See how it is built →">Placa ARM com cerca de 30 containers: proxy com HTTPS e 2FA, DNS próprio, VPN, backup cifrado e monitoramento. Ver como é montado →</span>
+        </a>
+      </section>
+
+      <section class="reveal" aria-label="Linha do tempo">
+        <div class="term-line" aria-hidden="true">
+          <span class="prompt-user">daniel</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-sign-prompt">$</span>
+          <span class="cmd">git log --oneline ./vida/</span>
+        </div>
+        <div class="timeline">
+          <article class="tl-item">
+            <h3><span data-en="Software Developer at Havan">Programador de Software na Havan</span> <span class="year">[2021 → hoje]</span></h3>
+            <p data-en="Credit system, biometrics and the migration to microservices.">Sistema de crédito, biometria e migração para microsserviços.</p>
+          </article>
+          <article class="tl-item">
+            <h3><span data-en="Postgraduate in Computer Engineering">Pós em Engenharia da Computação</span> <span class="year">[2025]</span></h3>
+            <p data-en="UNINTER, plus a postgraduate course in Project Management.">UNINTER, além da pós em Gestão de Projetos.</p>
+          </article>
+          <article class="tl-item">
+            <h3><span data-en="Systems Analysis and Development">Análise e Desenvolvimento de Sistemas</span> <span class="year">[2024]</span></h3>
+            <p data-en="UNINTER.">UNINTER.</p>
+          </article>
+          <article class="tl-item">
+            <h3><span data-en="Electromechanics Technician · 3rd place, international robotics">Técnico em Eletromecânica · 3º lugar internacional de robótica</span> <span class="year">[2018]</span></h3>
+            <p data-en="Senai São Paulo. Competition in Debrecen, Hungary.">Senai São Paulo. Competição em Debrecen, Hungria.</p>
+          </article>
+          <article class="tl-item">
+            <h3><span data-en="International robotics champion">Campeão internacional de robótica</span> <span class="year">[2016]</span></h3>
+            <p data-en="Tenerife, Spain.">Tenerife, Espanha.</p>
+          </article>
+          <article class="tl-item">
+            <h3><span data-en="FLL world runner-up">Vice-campeão mundial FLL</span> <span class="year">[2013]</span></h3>
+            <p data-en="St. Louis, USA.">St. Louis, EUA.</p>
+          </article>
+        </div>
+      </section>
+
+      <nav class="reveal" aria-label="Mais páginas">
+        <div class="term-line" aria-hidden="true">
+          <span class="prompt-user">daniel</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-sign-prompt">$</span>
+          <span class="cmd">ls ./navegacao/</span><span class="cursor"></span>
+        </div>
+        <div class="quick-links">
           <a href="sobre.html"><span class="link-arrow" aria-hidden="true">→</span>sobre.txt</a>
-          <a href="projetos.html"><span class="link-arrow" aria-hidden="true">→</span>projetos/</a>
           <a href="certificados.html"><span class="link-arrow" aria-hidden="true">→</span>certificados/</a>
           <a href="contato.html"><span class="link-arrow" aria-hidden="true">→</span>contato.txt</a>
           <a href="chat.html" id="chat-link" style="display:none"><span class="link-arrow" aria-hidden="true">→</span>chat-ia</a>

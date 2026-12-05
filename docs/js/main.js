@@ -3,7 +3,6 @@
 const CONFIG = Object.freeze({
   github: {
     username: 'DanielHoffmannO',
-    featuredRepos: ['CofreSenhas', 'SaudeConectada', 'FilmesApi', 'PrevisaoCompras', 'GerenciamentoFinanceiro', 'TruCoNsole'],
   },
   social: {
     linkedin: 'https://www.linkedin.com/in/daniel-hoffmann-bonicio/',
@@ -70,6 +69,7 @@ const TRANSLATIONS = Object.freeze({
     'nav.home': 'home',
     'nav.sobre': 'sobre',
     'nav.projetos': 'projetos',
+    'nav.servidor': 'servidor',
     'nav.certificados': 'certificados',
     'nav.contato': 'contato',
     'home.title': 'DANIEL HOFFMANN — Desenvolvedor Full Stack',
@@ -93,6 +93,7 @@ const TRANSLATIONS = Object.freeze({
     'nav.home': 'home',
     'nav.sobre': 'about',
     'nav.projetos': 'projects',
+    'nav.servidor': 'server',
     'nav.certificados': 'certificates',
     'nav.contato': 'contact',
     'home.title': 'DANIEL HOFFMANN — Full Stack Developer',
@@ -124,6 +125,7 @@ function initLayout() {
     { href: 'index.html', label: 'home', id: 'home', i18n: 'nav.home' },
     { href: 'sobre.html', label: 'sobre', id: 'sobre', i18n: 'nav.sobre' },
     { href: 'projetos.html', label: 'projetos', id: 'projetos', i18n: 'nav.projetos' },
+    { href: 'servidor.html', label: 'servidor', id: 'servidor', i18n: 'nav.servidor' },
     { href: 'certificados.html', label: 'certificados', id: 'certificados', i18n: 'nav.certificados' },
     { href: 'contato.html', label: 'contato', id: 'contato', i18n: 'nav.contato' },
   ];
@@ -240,7 +242,14 @@ function applyLang(lang) {
     if (text) el.innerHTML = text;
   });
 
+  // Textos com a versão em inglês no próprio HTML (data-en)
+  document.querySelectorAll('[data-en]').forEach((el) => {
+    if (el.dataset.pt === undefined) el.dataset.pt = el.innerHTML;
+    el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt;
+  });
+
   if (typeof initDynamicYears === 'function') initDynamicYears();
+  document.dispatchEvent(new CustomEvent('langchange', { detail: lang }));
 
   const btn = document.getElementById('langBtn');
   if (btn) btn.textContent = lang === 'pt' ? 'EN' : 'PT';

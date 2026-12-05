@@ -9,6 +9,8 @@ const LANG_COLORS = Object.freeze({
 });
 
 const CACHE_KEY = 'gh_repos_v2';
+
+const CURATED = new Map(PROJECTS_DATA.map((p, i) => [p.name.toLowerCase(), Object.assign({ order: i }, p)]));
 const CACHE_TTL = 10 * 60 * 1000;
 
 function el(tag, props, children) {
@@ -44,7 +46,7 @@ function initRepos() {
   const countEl = document.getElementById('projectCount');
   const searchEl = document.getElementById('repoSearch');
   const sortEl = document.getElementById('repoSort');
-  const featuredSet = new Set(CONFIG.github.featuredRepos.map((n) => n.toLowerCase()));
+  const featuredSet = new Set(PROJECTS_DATA.filter((p) => p.featured).map((p) => p.name.toLowerCase()));
 
   let allRepos = [];
   let activeLang = 'all';
@@ -111,7 +113,9 @@ function initRepos() {
       arr.sort((a, b) => {
         const af = featuredSet.has(a.name.toLowerCase()) ? 1 : 0;
         const bf = featuredSet.has(b.name.toLowerCase()) ? 1 : 0;
-        return af !== bf ? bf - af : byDate(a, b);
+        if (af !== bf) return bf - af;
+        if (af) return CURATED.get(a.name.toLowerCase()).order - CURATED.get(b.name.toLowerCase()).order;
+        return byDate(a, b);
       });
     }
     return arr;
@@ -123,7 +127,7 @@ function initRepos() {
       if (activeLang !== 'all' && r.language !== activeLang) return false;
       if (activeTopic && !(r.topics || []).includes(activeTopic)) return false;
       if (!q) return true;
-      return [r.name, r.description, r.language, ...(r.topics || [])].some((f) => f && String(f).toLowerCase().includes(q));
+      return [r.name, describe(r), r.language, ...(r.topics || [])].some((f) => f && String(f).toLowerCase().includes(q));
     }));
     if (countEl) countEl.textContent = `# ${filtered.length} repositório${filtered.length !== 1 ? 's' : ''}`;
     list.replaceChildren(...filtered.map((r) => renderRepo(r, featuredSet)));
@@ -144,6 +148,8 @@ function initRepos() {
     if (skeleton) skeleton.style.display = 'none';
   }
 
+  document.addEventListener('langchange', () => { if (allRepos.length) renderList(); });
+
   getRepos(username)
     .then(({ data, stale, err }) => {
       done();
@@ -151,8 +157,8 @@ function initRepos() {
         showError(error, [`Nenhum repositório encontrado para ${username}`]);
         return;
       }
-      allRepos = data;
-      renderFilters(data);
+      allRepos = data.map(enrich);
+      renderFilters(allRepos);
       renderList();
       if (stale) {
         const rate = err && err.message === 'rate-limit';
@@ -161,6 +167,10 @@ function initRepos() {
     })
     .catch((err) => {
       done();
+      // Sem API e sem cache: mostra a lista escrita no próprio site
+      allRepos = PROJECTS_DATA.map((p) => enrich({ name: p.name, html_url: `https://github.com/${username}/${p.name}`, topics: [] }));
+      renderFilters(allRepos);
+      renderList();
       const rate = err.message === 'rate-limit';
       const gh = safeUrl(`https://github.com/${encodeURIComponent(username)}`);
       showError(error, [
@@ -169,6 +179,30 @@ function initRepos() {
         el('span', { class: 'text-muted text-sm' }, ['Ou acesse: ', el('a', { href: gh, target: '_blank', rel: 'noopener', text: username })]),
       ]);
     });
+}
+
+function enrich(repo) {
+  const extra = CURATED.get(repo.name.toLowerCase());
+  if (!extra) return repo;
+  return Object.assign({}, repo, {
+    language: repo.language || extra.language,
+    topics: [...new Set([...(repo.topics || []), ...extra.topics])],
+  });
+}
+
+function describe(repo) {
+  const extra = CURATED.get(repo.name.toLowerCase());
+  if (!extra) return repo.description || '';
+  return currentLang === 'en' ? extra.en : extra.pt;
+}
+
+function ciBadge(repo) {
+  const extra = CURATED.get(repo.name.toLowerCase());
+  if (!extra || !extra.ci) return null;
+  const base = `https://github.com/${CONFIG.github.username}/${encodeURIComponent(repo.name)}/actions`;
+  return el('a', { class: 'ci-badge', href: base, target: '_blank', rel: 'noopener' }, [
+    el('img', { src: `${base}/workflows/${extra.ci}/badge.svg`, alt: `CI de ${repo.name}`, loading: 'lazy', height: '20' }),
+  ]);
 }
 
 function readCache() {
@@ -229,12 +263,14 @@ function renderRepo(repo, featuredSet) {
       ]),
       links,
     ]),
-    repo.description && el('p', { class: 'project-desc', text: repo.description }),
+    describe(repo) && el('p', { class: 'project-desc', text: describe(repo) }),
+    (repo.topics || []).length ? el('div', { class: 'tags project-tags' }, repo.topics.slice(0, 6).map((t) => el('span', { class: 'tag', text: t }))) : null,
     el('div', { class: 'project-meta' }, [
       lang && el('span', null, [dot, lang]),
       repo.stargazers_count ? el('span', { text: `★ ${repo.stargazers_count}` }) : null,
       repo.forks_count ? el('span', { text: `⑂ ${repo.forks_count}` }) : null,
-      el('span', { text: `updated: ${date}` }),
+      date ? el('span', { text: `updated: ${date}` }) : null,
+      ciBadge(repo),
     ]),
   ]);
 }

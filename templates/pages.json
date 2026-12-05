@@ -31,7 +31,8 @@
       }
     ],
     "scripts": [
-      "js/main.js"
+      "js/main.js",
+      "js/home.js"
     ]
   },
   {
@@ -55,7 +56,20 @@
     "canonical": "https://danielhoffmanno.github.io/DanielHoffmannO/projetos.html",
     "seo": true,
     "scripts": [
+      "js/projects-data.js",
       "js/modules/repos.js",
+      "js/main.js"
+    ]
+  },
+  {
+    "file": "servidor.html",
+    "dataPage": "servidor",
+    "dataPath": "~/servidor",
+    "title": "Servidor de casa — Daniel Hoffmann",
+    "desc": "Como é montado o servidor de casa de Daniel Hoffmann: placa ARM, Docker, proxy com HTTPS e 2FA, DNS, VPN, backup e monitoramento.",
+    "canonical": "https://danielhoffmanno.github.io/DanielHoffmannO/servidor.html",
+    "seo": true,
+    "scripts": [
       "js/main.js"
     ]
   },

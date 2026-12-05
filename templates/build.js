@@ -31,11 +31,11 @@ function renderHead(page) {
     );
     if (page.ogLocale) lines.push('  <meta property="og:locale" content="pt_BR">');
     lines.push(
-      '  <meta property="og:image" content="https://danielhoffmanno.github.io/DanielHoffmannO/assets/og-card.svg">',
+      '  <meta property="og:image" content="https://danielhoffmanno.github.io/DanielHoffmannO/assets/og-card.png">',
       '  <meta name="twitter:card" content="summary_large_image">',
       `  <meta name="twitter:title" content="${page.title}">`,
       `  <meta name="twitter:description" content="${ogDesc}">`,
-      '  <meta name="twitter:image" content="https://danielhoffmanno.github.io/DanielHoffmannO/assets/og-card.svg">',
+      '  <meta name="twitter:image" content="https://danielhoffmanno.github.io/DanielHoffmannO/assets/og-card.png">',
     );
   }
 
@@ -83,7 +83,7 @@ ${scripts}
 // sitemap.xml com lastmod (data do build)
 const today = new Date().toISOString().slice(0, 10);
 const urls = pages.filter((p) => p.seo && !p.noindex);
-const prio = { 'index.html': '1.0', 'sobre.html': '0.8', 'projetos.html': '0.8', 'certificados.html': '0.7', 'contato.html': '0.6' };
+const prio = { 'index.html': '1.0', 'sobre.html': '0.8', 'projetos.html': '0.8', 'servidor.html': '0.7', 'certificados.html': '0.7', 'contato.html': '0.6' };
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((p) => `  <url>

@@ -1,7 +1,7 @@
 // Service worker simples: cache do shell estático (stale-while-revalidate).
 // Chamadas cross-origin (API, fontes) e não-GET passam direto pela rede.
-const CACHE = 'portfolio-v6';
-const SHELL = ['./', 'index.html', 'sobre.html', 'projetos.html', 'certificados.html', 'contato.html', 'chat.html', '404.html', 'css/style.css', 'js/main.js', 'assets/icon.svg'];
+const CACHE = 'portfolio-v10';
+const SHELL = ['./', 'index.html', 'sobre.html', 'projetos.html', 'servidor.html', 'certificados.html', 'contato.html', 'chat.html', '404.html', 'css/style.css', 'js/main.js', 'js/home.js', 'js/projects-data.js', 'js/modules/repos.js', 'assets/icon.svg'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.allSettled(SHELL.map((u) => c.add(u)))).then(() => self.skipWaiting()));

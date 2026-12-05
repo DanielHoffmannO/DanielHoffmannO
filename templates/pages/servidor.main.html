@@ -1,0 +1,70 @@
+  <main class="page" id="main" tabindex="-1">
+    <div class="term">
+      <div class="reveal" aria-hidden="true">
+        <div class="term-line" aria-hidden="true">
+          <span class="prompt-user">daniel</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~/servidor</span><span class="prompt-sign-prompt">$</span>
+          <span class="cmd">cat servidor.md</span><span class="cursor"></span>
+        </div>
+        <div class="sep-line"><span class="text-muted"># ============================================</span></div>
+      </div>
+
+      <section class="reveal" aria-label="Visão geral">
+        <p class="text-block" data-en="At home I run a <strong>Rock Pi 4B+</strong> (ARM64, 6 cores, about 4 GB of RAM) with <strong>Debian 12</strong> and about <strong>30 Docker containers</strong>. It is where my projects actually run, with little memory and no room for waste.">Em casa mantenho uma <strong>Rock Pi 4B+</strong> (ARM64, 6 núcleos, cerca de 4 GB de RAM) com <strong>Debian 12</strong> e cerca de <strong>30 containers Docker</strong>. É onde meus projetos rodam de verdade, com pouca memória e sem espaço para desperdício.</p>
+      </section>
+
+      <section class="reveal" aria-label="Desenho do servidor">
+        <h2 class="section-heading"><span class="comment" data-en="# ---- how a request gets in ----"># ---- como um acesso chega ----</span></h2>
+        <ol class="flow">
+          <li><span class="flow-title" data-en="devices">aparelhos</span><span data-en="at home, or away through Tailscale">em casa, ou fora pelo Tailscale</span></li>
+          <li><span class="flow-title" data-en="DNS">DNS</span><span>Pi-hole → Unbound</span></li>
+          <li><span class="flow-title" data-en="front door">porta de entrada</span><span data-en="HTTPS reverse proxy + single sign-on with 2FA">proxy reverso com HTTPS + login único com 2FA</span></li>
+          <li><span class="flow-title" data-en="applications">aplicações</span><span data-en="Docker Compose containers on the ARM board">containers Docker Compose na placa ARM</span></li>
+        </ol>
+      </section>
+
+      <section class="reveal" aria-label="Peças do servidor">
+        <h2 class="section-heading"><span class="comment" data-en="# ---- what is in place ----"># ---- o que está montado ----</span></h2>
+        <div class="cards">
+          <article class="card">
+            <h3 data-en="Containers">Containers</h3>
+            <p data-en="About 30 services organised with Docker Compose on an ARM64 board.">Cerca de 30 serviços organizados com Docker Compose em uma placa ARM64.</p>
+            <div class="tags"><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">ARM64</span><span class="tag">Debian 12</span></div>
+          </article>
+          <article class="card">
+            <h3 data-en="HTTPS front door with 2FA">Entrada com HTTPS e 2FA</h3>
+            <p data-en="A reverse proxy in front of the services, HTTPS inside the network and single sign-on with a second factor.">Proxy reverso na frente dos serviços, HTTPS na rede interna e login único com segundo fator.</p>
+            <div class="tags"><span class="tag">Nginx Proxy Manager</span><span class="tag">Authelia</span></div>
+          </article>
+          <article class="card">
+            <h3 data-en="Own DNS">DNS próprio</h3>
+            <p data-en="Pi-hole filters the household queries and Unbound resolves them recursively.">Pi-hole filtra as consultas da casa e o Unbound resolve de forma recursiva.</p>
+            <div class="tags"><span class="tag">Pi-hole</span><span class="tag">Unbound</span></div>
+          </article>
+          <article class="card">
+            <h3 data-en="Access and protection">Acesso e proteção</h3>
+            <p data-en="Remote access over VPN, key-only SSH and a firewall on the server itself.">Acesso remoto por VPN, SSH somente com chave e firewall no próprio servidor.</p>
+            <div class="tags"><span class="tag">Tailscale</span><span class="tag">SSH</span><span class="tag">nftables</span></div>
+          </article>
+          <article class="card">
+            <h3 data-en="Backup">Backup</h3>
+            <p data-en="Encrypted backups.">Cópias de segurança cifradas.</p>
+            <div class="tags"><span class="tag">restic</span></div>
+          </article>
+          <article class="card">
+            <h3 data-en="Monitoring">Monitoramento</h3>
+            <p data-en="Tracking uptime, resource usage and container logs.">Acompanhamento de disponibilidade, uso de recursos e logs dos containers.</p>
+            <div class="tags"><span class="tag">Uptime Kuma</span><span class="tag">Netdata</span><span class="tag">Dozzle</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal" aria-label="Como trabalho">
+        <h2 class="section-heading"><span class="comment" data-en="# ---- how I work ----"># ---- como trabalho ----</span></h2>
+        <p class="text-block" data-en="I build and operate with the help of AI assistants: <strong>I decide, test and ship</strong>.">Desenvolvo e opero com ajuda de assistentes de IA: <strong>eu decido, testo e publico</strong>.</p>
+        <div class="cta-row">
+          <a class="cta cta-main" href="projetos.html" data-en="see projects">ver projetos</a>
+          <a class="cta" href="contato.html" data-en="get in touch">falar comigo</a>
+        </div>
+      </section>
+    </div>
+  </main>

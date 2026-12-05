@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img" aria-label="Desenho do servidor de casa: aparelhos, DNS com Pi-hole e Unbound, proxy reverso com HTTPS e 2FA, aplicações em Docker Compose, monitoramento, backup cifrado e firewall."><style>.w{animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-24}}@media (prefers-reduced-motion:reduce){.w{animation:none}}</style><g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+<rect x=".5" y=".5" width="859" height="339" rx="10" fill="#0a0a0a" stroke="#333"/>
+<text x="24" y="32" fill="#888" font-size="13"># servidor de casa · Rock Pi 4B+ (ARM64) · Debian 12 · ~30 containers</text>
+<rect x="24" y="58" width="180" height="64" rx="8" fill="#111" stroke="#00bcd4" stroke-opacity=".5"/><text x="114.0" y="85" text-anchor="middle" fill="#00bcd4" font-size="15" font-weight="700">aparelhos</text><text x="114.0" y="105" text-anchor="middle" fill="#aaa" font-size="12">casa ou Tailscale</text>
+<rect x="260" y="58" width="260" height="64" rx="8" fill="#111" stroke="#00ff41" stroke-opacity=".5"/><text x="390.0" y="85" text-anchor="middle" fill="#00ff41" font-size="15" font-weight="700">proxy reverso</text><text x="390.0" y="105" text-anchor="middle" fill="#aaa" font-size="12">HTTPS + login único com 2FA</text>
+<rect x="576" y="58" width="260" height="64" rx="8" fill="#111" stroke="#00ff41" stroke-opacity=".5"/><text x="706.0" y="85" text-anchor="middle" fill="#00ff41" font-size="15" font-weight="700">aplicações</text><text x="706.0" y="105" text-anchor="middle" fill="#aaa" font-size="12">Docker Compose</text>
+<path d="M204 90H260" fill="none" stroke="#00bcd4" stroke-width="2" stroke-dasharray="6 6" class="w"/>
+<path d="M520 90H576" fill="none" stroke="#00bcd4" stroke-width="2" stroke-dasharray="6 6" class="w"/>
+<rect x="24" y="170" width="180" height="64" rx="8" fill="#111" stroke="#ffb000" stroke-opacity=".5"/><text x="114.0" y="197" text-anchor="middle" fill="#ffb000" font-size="15" font-weight="700">DNS</text><text x="114.0" y="217" text-anchor="middle" fill="#aaa" font-size="12">Pi-hole + Unbound</text>
+<path d="M114 122V170" fill="none" stroke="#00bcd4" stroke-width="2" stroke-dasharray="6 6" class="w"/>
+<rect x="260" y="170" width="180" height="64" rx="8" fill="#111" stroke="#00ff41" stroke-opacity=".5"/><text x="350.0" y="197" text-anchor="middle" fill="#00ff41" font-size="15" font-weight="700">monitoramento</text><text x="350.0" y="217" text-anchor="middle" fill="#aaa" font-size="12">Kuma · Netdata · Dozzle</text>
+<rect x="458" y="170" width="180" height="64" rx="8" fill="#111" stroke="#00ff41" stroke-opacity=".5"/><text x="548.0" y="197" text-anchor="middle" fill="#00ff41" font-size="15" font-weight="700">backup</text><text x="548.0" y="217" text-anchor="middle" fill="#aaa" font-size="12">cifrado com restic</text>
+<rect x="656" y="170" width="180" height="64" rx="8" fill="#111" stroke="#00ff41" stroke-opacity=".5"/><text x="746.0" y="197" text-anchor="middle" fill="#00ff41" font-size="15" font-weight="700">proteção</text><text x="746.0" y="217" text-anchor="middle" fill="#aaa" font-size="12">nftables · SSH por chave</text>
+<path d="M706 122V146H350V170" fill="none" stroke="#00bcd4" stroke-width="2" stroke-dasharray="6 6" class="w"/>
+<path d="M548 146V170" fill="none" stroke="#00bcd4" stroke-width="2" stroke-dasharray="6 6" class="w"/>
+<path d="M706 146H746V170" fill="none" stroke="#00bcd4" stroke-width="2" stroke-dasharray="6 6" class="w"/>
+<text x="430" y="285" text-anchor="middle" fill="#e0e0e0" font-size="14">feito com ajuda de assistentes de IA: eu decido, testo e publico</text>
+<text x="430" y="312" text-anchor="middle" fill="#888" font-size="12">detalhes: danielhoffmanno.github.io/DanielHoffmannO/servidor.html</text>
+</g></svg>
