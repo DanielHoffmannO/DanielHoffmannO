@@ -42,11 +42,11 @@ Desenvolvedor Full Stack C#/.NET na **Havan** desde 2021, no sistema de crédito
 <!-- atividade:inicio -->
 | Repositório | Linguagem | Último envio |
 |---|---|---|
+| [TruCoNsole](https://github.com/DanielHoffmannO/TruCoNsole) | C# | 05/12/2026 |
+| [SaudeConectada](https://github.com/DanielHoffmannO/SaudeConectada) | C# | 05/12/2026 |
 | [PrevisaoCompras](https://github.com/DanielHoffmannO/PrevisaoCompras) | C# | 05/12/2026 |
-| [CofreSenhas](https://github.com/DanielHoffmannO/CofreSenhas) | Rust | 05/12/2026 |
-| [PagaRapido](https://github.com/DanielHoffmannO/PagaRapido) | C# | 05/12/2026 |
 | [PedraPapelTesoura](https://github.com/DanielHoffmannO/PedraPapelTesoura) | C# | 05/12/2026 |
-| [MausMorras](https://github.com/DanielHoffmannO/MausMorras) | C# | 05/12/2026 |
+| [PagaRapido](https://github.com/DanielHoffmannO/PagaRapido) | C# | 05/12/2026 |
 <!-- atividade:fim -->
 
 ## 🎓 Formação
