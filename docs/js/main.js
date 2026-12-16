@@ -248,6 +248,12 @@ function applyLang(lang) {
     el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt;
   });
 
+  // Links que mudam de destino em inglês (data-en-href)
+  document.querySelectorAll('[data-en-href]').forEach((el) => {
+    if (el.dataset.ptHref === undefined) el.dataset.ptHref = el.getAttribute('href');
+    el.setAttribute('href', lang === 'en' ? el.dataset.enHref : el.dataset.ptHref);
+  });
+
   if (typeof initDynamicYears === 'function') initDynamicYears();
   document.dispatchEvent(new CustomEvent('langchange', { detail: lang }));
 
