@@ -51,7 +51,7 @@ Desenvolvedor Full Stack C#/.NET na **Havan** desde 2021, no sistema de crédito
 
 ## 🎓 Formação
 
-- Pós-graduação em Engenharia da Computação (UNINTER)
+- Pós-graduação em Engenharia da Computação (UNINTER), em andamento
 - Pós-graduação em Gestão de Projetos (UNINTER)
 - Análise e Desenvolvimento de Sistemas (UNINTER)
 - Técnico em Eletromecânica (Senai São Paulo)
